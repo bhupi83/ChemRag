@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(powershell -Command \"Get-ChildItem 'C:\\\\Users\\\\Admin\\\\chem RAG'\")",
+      "Bash(mkdir -p \"/c/Users/Admin/chem RAG/modules\" \"/c/Users/Admin/chem RAG/utils\" \"/c/Users/Admin/chem RAG/logs\")",
+      "Bash(pip --version)",
+      "Bash(python -m venv .venv)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --quiet --upgrade pip)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --quiet -r requirements.txt)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\Admin\\chem RAG"
+    ]
+  }
+}
